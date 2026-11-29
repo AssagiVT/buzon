@@ -63,7 +63,7 @@ function escribirBandeja(room) {
   };
 }
 
-const station = location.hash.slice(1) || 'fc3e3e6acd0911b9';
+const station = location.hash.slice(1) || '740b8b4c8b0675ce';
 if (/^(?:[a-f0-9]{16}|[a-f0-9]{64})$/.test(station || '')) escribirBandeja(station);
 else {
   document.getElementById('send').disabled=true;
